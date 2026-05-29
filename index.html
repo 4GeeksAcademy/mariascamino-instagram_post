@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram Post</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <article class="post-card">
+      <header class="post-header">
+        <section class="profile-info">
+          <img
+            class="profile-image"
+            src="https://ui-avatars.com/api/?name=MC&background=e5e7eb&color=111827&size=50&rounded=true"
+            alt="Foto de perfil del usuario"
+          />
+          <section class="profile-text">
+            <p class="username">maria_camino</p>
+            <p class="location">Barcelona, España</p>
+          </section>
+        </section>
+
+        <button class="icon-button options-button" aria-label="Más opciones">
+          <i class="fa-solid fa-ellipsis-vertical options-icon" aria-hidden="true"></i>
+        </button>
+      </header>
+
+      <main class="post-main">
+        <section class="post-image-wrapper">
+          <img
+            class="post-image"
+            src="https://picsum.photos/350/340"
+            alt="Imagen principal del post"
+          />
+        </section>
+      </main>
+
+      <footer class="post-footer">
+        <section class="actions-row">
+          <section class="left-actions">
+            <button class="icon-button" aria-label="Me gusta">
+              <i class="fa-regular fa-heart action-icon" aria-hidden="true"></i>
+            </button>
+            <button class="icon-button" aria-label="Comentarios">
+              <i class="fa-regular fa-comment action-icon" aria-hidden="true"></i>
+            </button>
+            <button class="icon-button" aria-label="Compartir">
+              <i class="fa-regular fa-paper-plane action-icon" aria-hidden="true"></i>
+            </button>
+          </section>
+
+          <button class="icon-button" aria-label="Guardar">
+            <i class="fa-regular fa-bookmark action-icon" aria-hidden="true"></i>
+          </button>
+        </section>
+
+        <section class="likes-section">
+          <p>
+            <i class="fa-solid fa-heart likes-heart" aria-hidden="true"></i>
+            212 likes
+          </p>
+        </section>
+
+        <section class="caption">
+          <p>
+            <span class="username">maria_camino</span>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            <span class="hashtag">#travel</span>
+            <span class="hashtag">#sunset</span>
+            <span class="hashtag">#life</span>
+          </p>
+        </section>
+      </footer>
+    </article>
+  </body>
+</html>
